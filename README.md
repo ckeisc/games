@@ -1,3 +1,13 @@
-# games
+# Joe's Games
 
-Joe's Games — a catalog of six three.js browser games plus a 3D model viewer
+A catalog of Joe's browser games, all built with three.js and hosted on GitHub Pages.
+
+Live: https://ckeisc.github.io/games/
+
+- Sashimi Land — https://ckeisc.github.io/sashimi-land/
+- Phone Factory — https://ckeisc.github.io/phone-factory/
+- Globe Game — https://ckeisc.github.io/globe-game/
+- Coffee Crush — https://ckeisc.github.io/coffee-crush/
+- Rush Hour 3D — https://ckeisc.github.io/rush-hour-3d/
+- Flying Pikids — https://ckeisc.github.io/flying-pikids/
+- Three.js Model Viewer — https://ckeisc.github.io/three-js-model-viewer/
