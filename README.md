@@ -1,6 +1,6 @@
-# Joe's Games
+# Three.js Games
 
-A catalog of Joe's browser games, all built with three.js and hosted on GitHub Pages.
+A catalog of browser games, all built with three.js and hosted on GitHub Pages.
 
 Live: https://ckeisc.github.io/games/
 
