@@ -10,5 +10,5 @@ Live: https://ckeisc.github.io/games/
 - Coffee Crush — https://ckeisc.github.io/coffee-crush/
 - Rush Hour 3D — https://ckeisc.github.io/rush-hour-3d/
 - Flying Pikids — https://ckeisc.github.io/flying-pikids/
-- Light Gun Game — https://ckeisc.github.io/light-gun-game/
+- Virtua Gun — https://ckeisc.github.io/light-gun-game/
 - Three.js Model Viewer — https://ckeisc.github.io/three-js-model-viewer/
