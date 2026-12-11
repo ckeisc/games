@@ -70,6 +70,10 @@
     object-fit: cover;
     background: #0a0c0a;
   }
+  .card img.portrait {
+    aspect-ratio: 9 / 16;
+    object-position: center top;
+  }
   .card-body {
     padding: 18px 18px 20px;
     display: flex;
@@ -175,7 +179,7 @@
       </article>
 
       <article class="card">
-        <img src="shots/light-gun-game.jpg" alt="Light Gun Game gameplay screenshot">
+        <img class="portrait" src="shots/light-gun-game.jpg" alt="Light Gun Game gameplay screenshot">
         <div class="card-body">
           <h2>Light Gun Game</h2>
           <p>A three.js on-rails light gun game: tap to shoot through the Loading Dock container port across five scenes, then take down the Foreman boss.</p>
