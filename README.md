@@ -11,4 +11,5 @@ Live: https://ckeisc.github.io/games/
 - Rush Hour 3D — https://ckeisc.github.io/rush-hour-3d/
 - Flying Pikids — https://ckeisc.github.io/flying-pikids/
 - Virtua Gun — https://ckeisc.github.io/light-gun-game/
+- Bubu Car — https://ckeisc.github.io/bubu-car/
 - Three.js Model Viewer — https://ckeisc.github.io/three-js-model-viewer/
