@@ -8,7 +8,7 @@ Live: https://ckeisc.github.io/games/
 - Phone Factory — https://ckeisc.github.io/phone-factory/
 - Globe Game — https://ckeisc.github.io/globe-game/
 - Coffee Crush — https://ckeisc.github.io/coffee-crush/
-- Rush Hour 3D — https://ckeisc.github.io/rush-hour-3d/
+- Traffic Jam — https://ckeisc.github.io/rush-hour-3d/
 - Flying Pikids — https://ckeisc.github.io/flying-pikids/
 - Virtua Gun — https://ckeisc.github.io/light-gun-game/
 - Bubu Car — https://ckeisc.github.io/bubu-car/
